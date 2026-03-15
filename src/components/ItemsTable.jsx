@@ -59,7 +59,7 @@ export default function ItemsTable({
   };
 
   return (
-    <div className="bg-white h-[50vh] rounded-2xl py-6 px-6 shadow-sm border border-gray-100 flex flex-col">
+    <div className="bg-white min-h-[45vh] rounded-2xl py-6 px-6 shadow-sm border border-gray-100 flex flex-col">
       <div className="flex justify-between items-center mb-4">
         <input
           type="text"
@@ -72,14 +72,14 @@ export default function ItemsTable({
         {selectedCategory && (
           <button
             onClick={() => setShowItemForm(true)}
-            className="bg-blue-500 text-white px-4 py-2 rounded-xl hover:bg-blue-600 transition"
+            className="bg-black text-white px-4 py-2 rounded-xl hover:bg-gray-700 transition"
           >
             + Add Item
           </button>
         )}
       </div>
 
-      <div className="overflow-y-auto flex-grow">
+      <div className=" flex-grow">
         <table className="w-full">
           <thead className="border-b border-gray-200">
             <tr className="text-sm text-gray-600">
@@ -160,7 +160,7 @@ export default function ItemsTable({
             key={i}
             className={`px-3 py-1 rounded-lg border ${
               page === i + 1
-                ? "bg-blue-500 text-white border-blue-500"
+                ? "bg-black text-white border-black"
                 : "border-gray-200 hover:bg-gray-100"
             }`}
             onClick={() => setPage(i + 1)}

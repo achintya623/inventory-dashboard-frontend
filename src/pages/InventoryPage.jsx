@@ -71,7 +71,7 @@ export default function InventoryPage() {
   }, [search, selectedCategory]);
 
   return (
-    <div className="flex justify-between h-screen bg-[#f1f2f6]">
+    <div className="flex justify-between bg-[#f1f2f6] min-h-screen">
       <div className="w-[20vw] px-3 py-6 bg-[#f8f9ff]">
         <CategorySidebar
           selectedCategory={selectedCategory}
@@ -85,8 +85,7 @@ export default function InventoryPage() {
       </div>
 
       <div className="flex flex-col p-6 gap-6 w-[85vw]">
-        <div className="h-[5vh]" />
-
+        {/* <div> MAKE FOR LATER ADDING USERS OR ADMIN </div> */}
         <InventoryStats
           selectedCategory={selectedCategory}
           setSelectedCategory={setSelectedCategory}

@@ -12,7 +12,7 @@ import {
   CartesianGrid,
 } from "recharts";
 
-const COLORS = ["#6366f1", "#22c55e", "#f59e0b", "#ef4444", "#3b82f6"];
+const COLORS = ["#003049", "#14213d", "#fca311", "#94d2bd", "#d62828"];
 
 export default function Graphs({ selectedCategory }) {
   const [items, setItems] = useState([]);
@@ -73,8 +73,8 @@ export default function Graphs({ selectedCategory }) {
   }
 
   return (
-    <div className="w-full h-[28vh] rounded-2xl bg-white p-4 shadow-sm border border-gray-100 flex gap-6">
-      <div className="w-1/2 h-full">
+    <div className="w-full h-[30vh] flex gap-6">
+      <div className="w-1/3 h-full rounded-2xl bg-white p-4 shadow-sm border border-gray-100">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie data={pieData} dataKey="value" nameKey="name" outerRadius={85}>
@@ -88,7 +88,7 @@ export default function Graphs({ selectedCategory }) {
         </ResponsiveContainer>
       </div>
 
-      <div className="w-1/2 h-full">
+      <div className="w-2/3 h-full rounded-2xl bg-white p-4 shadow-sm border border-gray-100">
         <ResponsiveContainer width="100%" height="100%">
           <BarChart data={barData}>
             <CartesianGrid strokeDasharray="3 3" />
@@ -97,7 +97,7 @@ export default function Graphs({ selectedCategory }) {
 
             <Tooltip />
 
-            <Bar dataKey="value" fill="#3b82f6" radius={[6, 6, 0, 0]} />
+            <Bar dataKey="value" fill="#003049" radius={[6, 6, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </div>

@@ -36,7 +36,7 @@ export default function CategorySidebar({
 
         <button
           onClick={() => setShowCategoryForm(true)}
-          className="text-sm px-3 py-1 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition"
+          className="text-sm px-3 py-1 bg-black border-black border text-white rounded-lg hover:bg-gray-800 transition font-medium"
         >
           + Add
         </button>
@@ -48,8 +48,8 @@ export default function CategorySidebar({
           className={`flex justify-between items-center px-3 py-2 rounded-lg cursor-pointer transition group
             ${
               selectedCategory === null
-                ? "bg-blue-100 text-blue-700 font-semibold"
-                : "hover:bg-gray-100 font-semibold text-gray-700"
+                ? "bg-gray-300 text-black font-semibold"
+                : "hover:bg-gray-200 font-semibold text-gray-700"
             }`}
         >
           <span>All</span>
@@ -62,8 +62,8 @@ export default function CategorySidebar({
             className={`flex justify-between items-center px-3 py-2 rounded-lg cursor-pointer transition group
               ${
                 selectedCategory === item.id
-                  ? "bg-blue-100 text-blue-700 font-semibold"
-                  : "hover:bg-gray-100 text-gray-700 font-semibold"
+                  ? "bg-gray-300 text-black font-semibold"
+                  : "hover:bg-gray-200 text-gray-700 font-semibold"
               }`}
           >
             <span className="truncate">{item.name}</span>
