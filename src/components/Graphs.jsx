@@ -74,7 +74,7 @@ export default function Graphs({ selectedCategory }) {
 
   return (
     <div className="w-full h-[30vh] flex gap-6">
-      <div className="w-1/3 h-full rounded-2xl bg-white p-4 shadow-sm border border-gray-100">
+      <div className="w-[30vw] h-full rounded-2xl bg-white p-4 shadow-sm border border-gray-100">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie data={pieData} dataKey="value" nameKey="name" outerRadius={85}>

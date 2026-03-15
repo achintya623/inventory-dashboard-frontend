@@ -94,7 +94,7 @@ export default function ItemsTable({
             {loading && (
               <tr>
                 <td colSpan="4" className="text-center py-6 text-gray-400">
-                  Loading items...
+                  Loading items, takes 10-30 seconds...
                 </td>
               </tr>
             )}
